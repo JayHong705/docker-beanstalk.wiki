@@ -1,7 +1,8 @@
 ## Docker 등장 배경
 Docker의 container개념이 등장하기 전에는 코드를 배포/수정/운영하는 과정이 시간이 오래걸리고 어려웠었다. 왜냐면 간략히는 배포 과정에서 코드와 이를 구동하기 위한 infra가 분리되지 않아서 각 환경마다 infra가 개별적으로 빌드, 운영되고 있었기 때문이다. Docker는 infra를 분리해서 image로 만들어 놓고 Host 영역에서 이를 일괄관리하는 구조를 통해 application 코드를 배포/수정/삭제 가능하도록 해서 개발 생산성을 증대시켰다.
 
-
+<br>
+<br>
 ## Docker의 핵심 개념: 'Container'
 - '이미지 기반으로 생성/제거가 자유로움' (runnable instance of an image)
 - 내 application이 돌아가는 환경을 그대로 snapshot해놓고 이를 copy/paste 해서 버전 관리
