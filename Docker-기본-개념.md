@@ -3,6 +3,7 @@ Docker의 container개념이 등장하기 전에는 코드를 배포/수정/운�
 
 <br>
 <br>
+
 ## Docker의 핵심 개념: 'Container'
 - '이미지 기반으로 생성/제거가 자유로움' (runnable instance of an image)
 - 내 application이 돌아가는 환경을 그대로 snapshot해놓고 이를 copy/paste 해서 버전 관리
